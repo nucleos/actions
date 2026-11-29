@@ -8,11 +8,11 @@ on:
         required: false
         type: string
       PHP_VERSIONS:
-        default: '8.3,8.4,8.5'
+        default: '8.3,8.4,8.5,8.6'
         required: false
         type: string
       SYMFONY_VERSIONS:
-        default: '6.4,7.2'
+        default: '6.4,7.4,8.2'
         required: false
         type: string
       SYMFONY_KERNEL:
