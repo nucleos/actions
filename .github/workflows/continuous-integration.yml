@@ -60,6 +60,8 @@ jobs:
           script: |
             const phpVersions = process.env.PHP_VERSIONS.split(",").map(s => s.trim()).filter(Boolean)
             const symfonyVersions = process.env.SYMFONY_VERSIONS.split(",").map(s => s.trim()).filter(Boolean)
+            // Packages without Symfony dependency pass an empty list: run a single, unpinned entry
+            if (symfonyVersions.length === 0) symfonyVersions.push("")
             const dependencies = ["lowest", "highest"]
             const include = []
             for (const phpVersion of phpVersions) {
